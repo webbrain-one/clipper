@@ -1,3 +1,5 @@
+
+
 A simple, open-source macOS menu bar application for effortlessly 
 running Python scripts with an extra of motivation.
 
@@ -6,7 +8,7 @@ running Python scripts with an extra of motivation.
 ## Setting Up
 
 1. Clone Repository on XCode
-2. On _PythonControler.swift_ update Script's path
+2. On _PythonController.swift_ update Script's path
    
    ```SwiftUI
    sys.path.append("{/Users/...}/python-automation/python-automation/Scripts")
@@ -37,4 +39,4 @@ running Python scripts with an extra of motivation.
      }
    }
    .buttonStyle(.plain)
-   ``` 
+   ```
